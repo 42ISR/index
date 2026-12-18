@@ -1,4 +1,5 @@
 # Разработка пользовательских интерфейсов
+<img width="240" height="289" alt="image" src="https://github.com/user-attachments/assets/ae69dc63-85f0-4cca-b893-c7b22d52f6ff" />
 
 - [Телемост](https://telemost.yandex.ru/j/21049538844602)
 
